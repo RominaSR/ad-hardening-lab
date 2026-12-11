@@ -104,4 +104,4 @@ The exercise statement belongs to ESD Cybersecurity Academy. The walkthrough, ex
 ---
 
 
- *LinkedIn: https://www.linkedin.com/in/romina-romay-78497142/* · *rominaromay@hotmail.com*
+ *LinkedIn: https://www.linkedin.com/in/romina-romay-78497142/*
